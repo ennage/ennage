@@ -12,7 +12,7 @@
 
 ## **⚝→  bio  ⋆｡˚ ☁︎ ˚｡⋆｡˚☽˚｡⋆**
 - 🎓 computer science student 
-- 💻 currently learning **⋆˚࿔ python 𝜗𝜚˚⋆**
+- 💻 currently learning **⋆˚࿔ ? 𝜗𝜚˚⋆**
 
 ## **☘︎→  kit  ⋆｡ ﾟ☁︎｡ ⋆｡ ﾟ☾ ﾟ｡ ⋆**
 - 🎧 vocaloid
